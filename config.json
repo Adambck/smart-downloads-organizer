@@ -1,0 +1,52 @@
+{
+    "watch_folder": "C:\\Users\\adamb\\Downloads",
+    "categories": {
+        "Images": [
+            ".jpg",
+            ".jpeg",
+            ".png",
+            ".gif",
+            ".webp",
+            ".bmp"
+        ],
+        "PDF": [
+            ".pdf"
+        ],
+        "Documents": [
+            ".doc",
+            ".docx",
+            ".txt",
+            ".rtf",
+            ".odt"
+        ],
+        "Spreadsheets": [
+            ".xls",
+            ".xlsx",
+            ".csv"
+        ],
+        "Videos": [
+            ".mp4",
+            ".mkv",
+            ".avi",
+            ".mov",
+            ".webm"
+        ],
+        "Audio": [
+            ".mp3",
+            ".wav",
+            ".flac",
+            ".aac"
+        ],
+        "Archives": [
+            ".zip",
+            ".rar",
+            ".7z",
+            ".tar",
+            ".gz"
+        ],
+        "Installers": [
+            ".exe",
+            ".msi"
+        ]
+    }
+}
